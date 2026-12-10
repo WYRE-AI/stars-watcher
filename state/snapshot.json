@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-09T14:07:17.915534+00:00",
+  "captured_at": "2026-12-10T14:07:45.267763+00:00",
   "clones_14d": {
     "1password-mcp": 25,
     "abnormal-mcp": 127,
@@ -276,7 +276,7 @@
     "kaseya-vsa-mcp": "1.1.8",
     "keeper-mcp": "1.0.5",
     "knowbe4-mcp": "1.1.7",
-    "kpn-mcp": "2.3.2",
+    "kpn-mcp": "2.4.0",
     "liongard-mcp": "2.3.10",
     "mailprotector-mcp": "1.0.5",
     "marketsharp-mcp": "1.0.0",
@@ -362,7 +362,7 @@
     "connectwise-automate-cli": 0,
     "connectwise-automate-mcp": 1,
     "connectwise-cpq-mcp": 0,
-    "connectwise-manage-mcp": 33,
+    "connectwise-manage-mcp": 34,
     "continuity-byoidp": 0,
     "continuity-server-postgres": 0,
     "cork-mcp": 0,
